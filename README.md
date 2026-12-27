@@ -10,17 +10,18 @@
 ## Проекты
 
 ### Анализ данных Olist
-**Цель:** ...
-
-**Код:**  [Часть 1](https://github.com/VladislavKostenetskiy/ProjectFiles/blob/main/Part_1_project.md)
 
 **Описание:** ...
+
+**Цели:**
 
 **Навыки:** ...
 
 **Технологии:** SQL
 
 **Результаты:** ...
+
+[Подробнее](https://github.com/VladislavKostenetskiy/ProjectFiles/blob/main/Part_1_project.md)
 
 # SQL
 ### База данных: от проверки данных до аналитических выводов
