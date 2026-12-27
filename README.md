@@ -21,8 +21,8 @@
 
 **Результаты:** ...
 
-[Подробнее](https://github.com/VladislavKostenetskiy/ProjectFiles/blob/main/Part_1_project.md)
-
+[Узнать подробнее](https://github.com/VladislavKostenetskiy/ProjectFiles/blob/main/Part_1_project.md)
+---
 # SQL
 ### База данных: от проверки данных до аналитических выводов
 
